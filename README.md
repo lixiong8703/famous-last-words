@@ -1,8 +1,8 @@
 # Famous Last Words Before Prod Breaks
 
-[![bounty](https://make.fun/badge/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01/bounty.svg)](https://make.fun/c/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01)
-[![rank](https://make.fun/badge/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01/rank.svg)](https://make.fun/c/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01)
-[![reward](https://make.fun/badge/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01/reward.svg)](https://make.fun/c/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01)
+[![bounty](https://make.fun/badge/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01/lixiong8703/famous-last-words/bounty.svg)](https://make.fun/bounty/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01)
+[![rank](https://make.fun/badge/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01/lixiong8703/famous-last-words/rank.svg)](https://make.fun/bounty/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01)
+[![reward](https://make.fun/badge/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01/lixiong8703/famous-last-words/reward.svg)](https://make.fun/bounty/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01)
 
 > I removed the old table first to keep things clean. The migration runs after.
 
